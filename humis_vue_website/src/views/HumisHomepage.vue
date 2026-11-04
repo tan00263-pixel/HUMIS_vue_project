@@ -1,5 +1,6 @@
 <script setup>
 
+import BottomNav from "@/components/BottomNav.vue";
 </script>
 
 <template>
@@ -78,11 +79,8 @@
         <div style="clear: both;"></div>
       </div>
 
-      <nav class="bottom">
-        <a href="#">Disclaimer</a>
-        <a href="#">Text only</a>
-        <a href="#">Webmaster</a>
-      </nav>
+      <bottom-nav/>
+
     </section>
 
     <footer>
@@ -93,5 +91,117 @@
 </template>
 
 <style scoped>
+
+  div.container {
+    min-width: 390px;
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: white;
+
+    header {
+      img {
+        display: block;
+        width: 100%;
+      }
+    }
+
+    section.middle {
+      padding: 10px;
+      min-height: 500px;
+      background-image: url(@/assets/files/uofu_medallion_rt.gif);
+      background-repeat: no-repeat;
+      background-position: bottom right;
+    }
+
+    div.green-box {
+      min-height: 550px;
+      background-color: #C8CAAF;
+      padding: 10px;
+      margin: 10px 0 80px;
+      border-radius: 10px;
+
+      aside {
+        &.left-side {
+          display: none;
+        }
+      }
+
+      main {
+        background-color: #fff;
+        padding: 10px;
+
+        img {
+          width: 100%;
+        }
+      }
+
+      div.links {
+        display: flex;
+        flex-direction: column;
+        margin-top: 50px;
+        position: absolute;
+        bottom: 175px;
+
+
+      }
+    }
+
+    footer {
+      background-color: #676E3D;
+      text-align: center;
+      color: white;
+      font-size: 10px;
+      padding: 10px;
+    }
+
+    /* Tablet and up overrides*/
+    @media screen and (width >= 600px) {
+      /* A breakpoint*/
+      section.middle {
+        > nav { /* nav child */
+
+          &.drop-down-menu {
+            display: none;
+          }
+        }
+
+        div.green-box {
+          padding: 20px 30px;
+
+          aside {
+            &.left-side {
+              display: block;
+              float: left;
+              width: 33%;
+
+              nav {
+                a {
+                  display: block;
+                  text-transform: uppercase;
+                  font-size: 10px;
+                  color: #000;
+                  border-bottom: 2px solid var(--engDeptGreen);
+                  text-decoration: none;
+                  padding: 10px 0 10px 10px;
+
+                  &:hover {
+                    background-color: var(--engDeptGreen);
+                    color: #fff;
+                  }
+
+                }
+
+              }
+            }
+          }
+
+          main {
+            float: right;
+            width: 60%;
+          }
+        }
+      }
+    }
+  }
 
 </style>
