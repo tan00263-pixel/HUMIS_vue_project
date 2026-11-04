@@ -2,73 +2,66 @@
 
 import BottomNav from "@/components/BottomNav.vue";
 import TopNav from "@/components/TopNav.vue";
+import LeftNav from "@/assets/LeftNav.vue";
 </script>
 
 <template>
   <section class="container">
 
-  <header>
+    <header>
 
-    <router-link :to="{ name: 'home' }">
-      <img src="@/assets/files/historyHeader.gif" alt="U of U History Department banner">
+      <router-link :to="{ name: 'home' }">
+        <img src="@/assets/files/historyHeader.gif" alt="U of U History Department banner">
       </router-link>
 
-    <img src="@/assets/files/histBooks01.jpg" alt="Books on table">
-  </header>
+      <img src="@/assets/files/histBooks01.jpg" alt="Books on table">
+    </header>
 
-  <section class="middle">
-    <div class="left-side">
-      <nav class="left-nav">
-        <a href="about-us.html" class="active">About Us</a>
-        <a href="#">Faculty &amp; Staff</a>
-        <a href="#">Undergraduate Students</a>
-        <a href="#">Graduate Students</a>
-        <a href="#">Courses &amp; Syllabi</a>
-        <a href="#">News &amp; Announcements</a>
-        <a href="#">Friends &amp; Alumni</a>
-        <a href="contact-us.html">Contact Us</a>
-      </nav>
+    <section class="middle">
+      <div class="left-side">
 
-      <div class="login-links">
-        <img src="@/assets/files/login-humis.gif" alt="Login HUMIS"/>
-        <img src="@/assets/files/login-cis.gif" alt="Login CIS"/>
+        <left-nav/>
+
+        <div class="login-links">
+          <img src="@/assets/files/login-humis.gif" alt="Login HUMIS"/>
+          <img src="@/assets/files/login-cis.gif" alt="Login CIS"/>
+        </div>
       </div>
-    </div>
 
-    <section class="inner">
+      <section class="inner">
 
-      <nav class="drop-down-menu">
-        Navigate:
+        <nav class="drop-down-menu">
+          Navigate:
 
-        <label for="major-navigation">
-          <select name="major-navigation" id="major-navigation">
-            <option value="#">About Us</option>
-            <option value="#">Faculty &amp; Staff</option>
-            <option value="#">Undergraduate Students</option>
-            <option value="#">Graduate Students</option>
-            <option value="#">Courses &amp; Syllabi</option>
-            <option value="#">News &amp; Announcements</option>
-            <option value="#">Friends &amp; Alumni</option>
-            <option value="#">Contact Us</option>
-          </select>
-        </label>
-      </nav>
+          <label for="major-navigation">
+            <select name="major-navigation" id="major-navigation">
+              <option value="#">About Us</option>
+              <option value="#">Faculty &amp; Staff</option>
+              <option value="#">Undergraduate Students</option>
+              <option value="#">Graduate Students</option>
+              <option value="#">Courses &amp; Syllabi</option>
+              <option value="#">News &amp; Announcements</option>
+              <option value="#">Friends &amp; Alumni</option>
+              <option value="#">Contact Us</option>
+            </select>
+          </label>
+        </nav>
 
-      <top-nav/>
+        <top-nav/>
 
-      <main>
-        <slot></slot>
-      </main>
+        <main>
+          <slot></slot>
+        </main>
 
-      <bottom-nav/>
+        <bottom-nav/>
 
+      </section>
     </section>
-  </section>
 
 
-  <footer>
-    380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CITY | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
-  </footer>
+    <footer>
+      380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CITY | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
+    </footer>
 
   </section>
 
@@ -121,48 +114,6 @@ section.container {
         }
       }
 
-      nav.minor {
-        display: flex;
-        justify-content: center;
-        font-size: 10px;
-        align-items: center;
-
-        a {
-          color: var(--black);
-          border-right: 1px solid black;
-          padding-right: 5px;
-          margin-right: 5px;
-          text-decoration: none;
-
-          &:hover {
-            text-decoration: underline;
-          }
-
-          img {
-            vertical-align: middle;
-          }
-
-          &:last-of-type {
-            border-right: none;
-          }
-
-          &.active {
-            text-decoration: underline;
-          }
-        }
-
-        &.top {
-          text-transform: uppercase;
-          margin-top: 5px;
-          order: -2;
-        }
-
-        &.bottom {
-          text-transform: lowercase;
-          margin-bottom: 5px;
-        }
-      }
-
       main {
         padding: 30px;
 
@@ -200,30 +151,6 @@ section.container {
         background-color: var(--grey-light);
         border-right: 2px solid var(--green-light);
         padding-bottom: 20px;
-
-        nav.left-nav {
-          margin: 20px 20px 0;
-
-          a {
-            display: block;
-            text-transform: uppercase;
-            font-size: 10px;
-            color: var(--black);
-            border-bottom: 2px solid var(--engDeptGreen);
-            text-decoration: none;
-            padding: 10px 0 10px 10px;
-
-            &:hover {
-              background-color: var(--engDeptGreen);
-              color: #fff;
-            }
-
-            &.active {
-              font-weight: bold;
-              font-size: 12px;
-            }
-          }
-        }
 
         div.login-links {
           display: flex;
