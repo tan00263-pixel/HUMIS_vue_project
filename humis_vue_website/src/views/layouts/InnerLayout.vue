@@ -167,7 +167,7 @@ section.container {
           display: none;
         }
 
-        nav.minor {
+        nav{
           justify-content: flex-end;
         }
 
