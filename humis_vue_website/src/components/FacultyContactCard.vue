@@ -1,6 +1,4 @@
 <script setup>
-import {pr} from "vue-router/dist/index-u4XkZVDG.d.ts";
-
 const props = defineProps({
   theirInfo: {
     type: Object,
@@ -12,9 +10,9 @@ const props = defineProps({
 <template>
 
   <p class="faculty-contact-card">
-    <span class="name">{{props.theirInfo.fName }} {{ props.theirInfo.lName }}</span>
-    <span class = "title">{{ props.theirInfo.title }}</span>
-   <span class = "address">{{props/theirInfo.address}}</span>
+    <span class="name">{{ props.theirInfo.fName }} {{ props.theirInfo.lName }}</span>
+    <span class="title">{{ props.theirInfo.title }}</span>
+    <span class="address">{{ props / theirInfo.address }}</span>
     {{ props.theirInfo.phoneNumber }}<br/>
 
     <a :href="'tel: ' + props.theirInfo.phoneNumber" v-text="props.theirInfo.phoneNumber"/>
@@ -24,17 +22,26 @@ const props = defineProps({
   </p>
 
 
-
 </template>
 
 <style scoped>
 p.faculty-contact-card {
-  a{
+  span {
+    display: block;
+
+    &.name {
+      font-weight: bold;
+    }
+  }
+
+  a {
+    display: block;
     color: black;
     text-decoration: none;
-  }
-  &:hover{
-    text-decoration: underline;
+
+    &:hover {
+      text-decoration: underline;
+    }
   }
 }
 

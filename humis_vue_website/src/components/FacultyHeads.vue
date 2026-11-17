@@ -43,7 +43,7 @@ const faculty = [ericH, aBiesinger, rHorn, lAdams]
 
 <template>
 
-  <faculty-contact-card v-for="person in faculty" :their-info="person"/>
+  <faculty-contact-card v-for="somebody in faculty" :their-info="somebody"/>
 
 </template>
 

@@ -17,7 +17,7 @@
 
       <div class="bottom">
 
-        <slot name="right-top">
+        <slot name="left-bottom">
           bottom of left side
         </slot>
 
