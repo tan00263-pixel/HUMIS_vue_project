@@ -1,5 +1,5 @@
 <script setup>
-import FacultyContactCard from "@/components/FacultyContactCard.vue";
+import FacultyContactCard from "@/views/FacultyAndStaff/FacultyContactCard.vue";
 
 const ericH ={
   fName: 'Eric',
@@ -16,9 +16,9 @@ const aBiesinger = {
   title: 'Undergraduate Advisor',
   address: '211 Carlson Hall',
   phoneNumber: '581-6420',
-  email: 'amanda.biesinger@utah.edu'
-
+  email: 'amanda.biesinger@utah.edu',
 }
+
 const rHorn = {
   fName: 'Rebecca',
   lName: 'Horn',

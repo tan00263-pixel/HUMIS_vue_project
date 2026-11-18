@@ -2,29 +2,26 @@
 
 import InnerLayout from "@/views/layouts/InnerLayout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
-import FacultyHeads from "@/components/FacultyHeads.vue";
+import FacultyHeads from "@/views/FacultyAndStaff/FacultyHeads.vue";
+import FacultyNav from "@/views/FacultyAndStaff/FacultyNav.vue";
 </script>
 
 <template>
 
   <inner-layout>
 
-    <p> faculty and staff page </p>
-
     <two-column-layout>
 
       <template #left-top>
-        Faculty and staff content for the top of the left column
+        <faculty-nav/>
       </template>
 
       <template #left-bottom>
-        this should be that list of the department heads
         <faculty-heads/>
-
       </template>
 
       <template #right-side>
-        this could be all the content for mr basso
+        <router-view/>
       </template>
 
     </two-column-layout>
