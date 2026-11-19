@@ -56,7 +56,7 @@ const router = createRouter({
           path: 'staff-listing',
           name: 'staff-listing',
           component: StaffListing,
-        },
+        }
       ],
       meta:{
         prettyName: 'Faculty and Staff',
