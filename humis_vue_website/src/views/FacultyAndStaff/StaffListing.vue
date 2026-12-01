@@ -1,11 +1,9 @@
 <script setup>
-
+import PersonTypeList from "@/views/FacultyAndStaff/PersonTypeList.vue";
 </script>
 
 <template>
-<h5>Staff Listing</h5>
-
-  <p v-for="item in 25">this might be a staff person info</p>
+  <person-type-list type="staff"/>
 </template>
 
 <style scoped>

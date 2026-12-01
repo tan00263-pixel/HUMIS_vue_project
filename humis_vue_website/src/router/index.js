@@ -7,6 +7,7 @@ import FacultyAndStaffLandingPage from "@/views/FacultyAndStaff/FacultyAndStaffL
 import FacultyListing from "@/views/FacultyAndStaff/FacultyListing.vue";
 import StaffListing from "@/views/FacultyAndStaff/StaffListing.vue";
 import NewFaculty from "@/views/FacultyAndStaff/NewFaculty.vue";
+import FacultyDetails from "@/views/FacultyAndStaff/FacultyDetails.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -56,7 +57,12 @@ const router = createRouter({
           path: 'staff-listing',
           name: 'staff-listing',
           component: StaffListing,
-        }
+        },
+    {
+      path: 'faculty-details/:facultyId',
+      name: 'faculty-details',
+      component: FacultyDetails,
+    }
       ],
       meta:{
         prettyName: 'Faculty and Staff',
