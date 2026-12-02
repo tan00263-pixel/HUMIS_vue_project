@@ -1,5 +1,15 @@
 <script setup>
+import {useRoute} from "vue-router";
+import newFacultyData from "@/data/new-faculty-data.js";
+import {computed} from "vue";
 
+const route = useRoute();
+
+const isOnNewFacultyRoute = computed(() => {
+  return route.name === 'new-faculty' || route.name === 'faculty-details';
+  // if my current route is EITHER new-faculty OR faculty-details, THEN return "true"
+  //if my current route is NOT new-faculty Or faculty-details, THEN return "false"
+})
 </script>
 
 <template>
@@ -9,7 +19,17 @@
     <div class="links">
 
       <router-link :to="{ name: 'new-faculty' }">New Faculty</router-link>
+
+      <div v-if="isOnNewFacultyRoute" class="indented">
+        <router-link
+            v-for="person in newFacultyData"
+            :to ="{name:'faculty-details', params:{facultyId: person.id}}"
+            v-text="`${person.first_name} ${person.last_name}`"
+        />
+      </div>
+
       <router-link :to="{ name: 'faculty-listing' }">Faculty Listing</router-link>
+
       <router-link :to="{ name: 'staff-listing' }">Staff Listing</router-link>
 
     </div>
@@ -36,6 +56,16 @@ section.faculty-nav {
 
       &.router-link-active {
         font-weight: bold;
+      }
+    }
+
+    .indented {
+      margin-left: 1rem;
+      display: flex;
+      flex-direction: column;
+
+      a {
+        color: var(--burgundy);
       }
     }
   }

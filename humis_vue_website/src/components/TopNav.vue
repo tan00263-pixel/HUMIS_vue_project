@@ -12,7 +12,8 @@
     </router-link>
 
     <a href="#">
-      <img src="@/assets/files/u_small.gif" alt="U of U logo"/> </a>
+      <img src="@/assets/files/u_small.gif" alt="U of U logo"/>
+    </a>
   </nav>
 </template>
 

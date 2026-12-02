@@ -2,7 +2,7 @@
 
 import BottomNav from "@/components/BottomNav.vue";
 import TopNav from "@/components/TopNav.vue";
-import LeftNav from "@/assets/LeftNav.vue";
+import LeftNav from "@/components/LeftNav.vue";
 </script>
 
 <template>

@@ -1,15 +1,46 @@
 <script setup>
+import {ref, watch} from "vue";
 import {useRoute} from 'vue-router'
+import newFacultyData from "@/data/new-faculty-data.js";
 
 const route = useRoute()
+const facultyMember = ref(null)
+
+const loadFaculty = async (id) => {
+ facultyMember.value = newFacultyData.find(faculty => faculty.id === Number(id)) ?? null
+}
+
+console.log('What is the value of facultyMamber now?', facultyMember.value)
+
+watch(
+    () => route.params.facultyId,
+    (id) => loadFaculty(id),
+    {immediate: true}
+)
+
 </script>
 
 <template>
-  <h1>Details for a faculty member:</h1>
+  <div v-if="facultyMember" class="container">
+    <h4 v-text="`${facultyMember.first_name} ${facultyMember.last_name}`"/>
 
-  <h3>This is the parameter from my route: {{ route.params.facultyId }}</h3>
+    <img :src="facultyMember.photo"/>
+
+    <p v-text="facultyMember.profile"/>
+
+  </div>
+
+  <p v-else> Sorry, no faculty members found at this id: {{ route.params.facultyId }}</p>
+
 </template>
 
 <style scoped>
+div.container {
+  border: 1px red dotted;
 
+  img {
+    float: left;
+    margin: 0 10px 10px 0;
+  }
+}
 </style>

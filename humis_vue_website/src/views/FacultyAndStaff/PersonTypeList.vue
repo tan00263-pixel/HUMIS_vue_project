@@ -1,5 +1,5 @@
 <script setup>
-import facultyAndStaffTogetherData from "@/assets/data/faculty-and-staff-together-data.js";
+import facultyAndStaffTogetherData from "@/data/faculty-and-staff-together-data.js";
 import FacultyContactCard from "@/views/FacultyAndStaff/FacultyContactCard.vue";
 import {ref} from "vue";
 
@@ -27,8 +27,8 @@ const name =ref()
       v-for="person in facultyAndStaffTogetherData
       .filter(item => item.type === props.type
       && (
-          item.first_name.includes(name) ||
-          item.last_name.includes(name)
+          item.first_name.toLowerCase().includes(name) ||
+          item.last_name.toLowerCase().includes(name)
           )
          )"
       :their-info="person"/>
