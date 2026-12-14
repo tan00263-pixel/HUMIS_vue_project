@@ -4,7 +4,9 @@ import PersonTypeList from "@/views/FacultyAndStaff/PersonTypeList.vue";
 
 <template>
   <h5> Faculty Listing </h5>
-<p>This should be my faculty listing content file</p>
+
+  <person-type-list type="faculty"/>
+
 </template>
 
 <style scoped>

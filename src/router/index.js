@@ -1,13 +1,15 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
 import HumisHomepage from "@/views/HumisHomepage.vue";
-import AboutUs from '@/views/AboutUs.vue'
+import AboutUs from "@/views/AboutUs.vue";
 import ContactUs from "@/views/ContactUs.vue";
 import FacultyAndStaffLandingPage from "@/views/FacultyAndStaff/FacultyAndStaffLandingPage.vue";
 import FacultyListing from "@/views/FacultyAndStaff/FacultyListing.vue";
 import StaffListing from "@/views/FacultyAndStaff/StaffListing.vue";
 import NewFaculty from "@/views/FacultyAndStaff/NewFaculty.vue";
 import FacultyDetails from "@/views/FacultyAndStaff/FacultyDetails.vue";
+import UndergraduateStudentsLanding from "@/views/UndergraduateStudents/UndergraduateStudentsLanding.vue";
+import Advising from "@/views/UndergraduateStudents/Advising.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -67,7 +69,25 @@ const router = createRouter({
       meta:{
         prettyName: 'Faculty and Staff',
       }
-    }
+    },
+
+    {
+      path: '/undergraduateStudents',
+      name: 'undergraduateStudents',
+      component: UndergraduateStudentsLanding,
+      children: [
+        {
+          path: '/advising',
+          name: 'advising',
+          component: Advising,
+
+        }
+      ],
+      meta:{
+        prettyName: 'Undergraduate Students',
+      }
+
+    },
   ],
 })
 

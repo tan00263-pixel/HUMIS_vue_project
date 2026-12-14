@@ -7,7 +7,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+humis_vue_website/node_modules
 .DS_Store
 dist
 dist-ssr
@@ -15,8 +15,8 @@ coverage
 *.local
 
 # Editor directories and files
-.vscode/*
-!.vscode/extensions.json
+../.vscode/*
+!../.vscode/extensions.json
 .idea
 *.suo
 *.ntvs*

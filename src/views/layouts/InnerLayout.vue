@@ -11,10 +11,10 @@ import LeftNav from "@/components/LeftNav.vue";
     <header>
 
       <router-link :to="{ name: 'home' }">
-        <img src="@/assets/files/historyHeader.gif" alt="U of U History Department banner">
+        <img src="../../assets/files/historyHeader.gif" alt="U of U History Department banner">
       </router-link>
 
-      <img src="@/assets/files/histBooks01.jpg" alt="Books on table">
+      <img src="../../assets/files/histBooks01.jpg" alt="Books on table">
     </header>
 
     <section class="middle">
@@ -23,8 +23,8 @@ import LeftNav from "@/components/LeftNav.vue";
         <left-nav/>
 
         <div class="login-links">
-          <img src="@/assets/files/login-humis.gif" alt="Login HUMIS"/>
-          <img src="@/assets/files/login-cis.gif" alt="Login CIS"/>
+          <img src="../../assets/files/login-humis.gif" alt="Login HUMIS"/>
+          <img src="../../assets/files/login-cis.gif" alt="Login CIS"/>
         </div>
       </div>
 

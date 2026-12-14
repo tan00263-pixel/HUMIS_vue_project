@@ -1,0 +1,20 @@
+<script setup>
+import InnerLayout from "@/views/layouts/InnerLayout.vue";
+import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
+
+</script>
+
+<template>
+  <inner-layout>
+
+    <two-column-layout>
+
+
+    </two-column-layout>
+
+  </inner-layout>
+</template>
+
+<style scoped>
+
+</style>

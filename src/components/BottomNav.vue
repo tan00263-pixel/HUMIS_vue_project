@@ -11,5 +11,5 @@
 </template>
 
 <style scoped>
-@import "@/assets/top-and-bottom-nav.css";
+@import "../assets/top-and-bottom-nav.css";
 </style>

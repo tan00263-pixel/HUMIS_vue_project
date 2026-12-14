@@ -9,8 +9,8 @@ import LeftNav from "@/components/LeftNav.vue";
   <div class="container">
 
     <header>
-      <img src="@/assets/files/historyHome.gif" alt="U of U History Department logo">
-      <img src="@/assets/files/histHomepic.jpg" alt="bookshelf">
+      <img src="../assets/files/historyHome.gif" alt="U of U History Department logo">
+      <img src="../assets/files/histHomepic.jpg" alt="bookshelf">
     </header>
 
     <section class="middle">
@@ -39,20 +39,20 @@ import LeftNav from "@/components/LeftNav.vue";
 
           <div class="links">
             <a href="#">
-              <img src="@/assets/files/login-humis.gif" alt="Log in to HUMIS"/>
+              <img src="../assets/files/login-humis.gif" alt="Log in to HUMIS"/>
             </a>
 
             <a href="#">
-              <img src="@/assets/files/login-cis.gif" alt="Login to CIS"/>
+              <img src="../assets/files/login-cis.gif" alt="Login to CIS"/>
             </a>
           </div>
 
         </aside>
 
         <main>
-          <img src="@/assets/files/women_w_pottery.jpg" alt="women w pottery">
+          <img src="../assets/files/women_w_pottery.jpg" alt="women w pottery">
 
-          <h1> NEWS &amp; ANNOUNCEMENTS</h1>
+          <h5> NEWS &amp; ANNOUNCEMENTS</h5>
 
           <p>The History of Women & Gender in Mexico: Met wismodo lestrud mod ent lum dit
             nim iure erostis nos nulpute ming ea conse molore dipis nullutem numsan velis nisi blaor
@@ -61,7 +61,7 @@ import LeftNav from "@/components/LeftNav.vue";
             cor iriustie commod minciliquate tatum vero odipit, vulla feuisis molore tat, sim dit alis
           </p>
 
-          <h2> > > more news &amp; announcements </h2>
+          <h5> > > more news &amp; announcements </h5>
 
         </main>
 
@@ -97,7 +97,7 @@ import LeftNav from "@/components/LeftNav.vue";
     section.middle {
       padding: 10px;
       min-height: 500px;
-      background-image: url(@/assets/files/uofu_medallion_rt.gif);
+      background-image: url(../assets/files/uofu_medallion_rt.gif);
       background-repeat: no-repeat;
       background-position: bottom right;
     }
