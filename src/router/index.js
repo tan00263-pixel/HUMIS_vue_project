@@ -44,6 +44,7 @@ const router = createRouter({
       name: 'faculty-and-staff',
       component: FacultyAndStaffLandingPage,
       /*These are this page's (route's) child routes (or pages) */
+      redirect: { name: 'new-faculty'},
       children: [
         {
           path: 'new-faculty',

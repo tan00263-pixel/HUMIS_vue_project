@@ -6,7 +6,7 @@ import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 
 <template>
   <inner-layout>
-
+<h2>Undergraduate Students</h2>
     <two-column-layout>
 
 
