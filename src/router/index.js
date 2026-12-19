@@ -9,7 +9,14 @@ import StaffListing from "@/views/FacultyAndStaff/StaffListing.vue";
 import NewFaculty from "@/views/FacultyAndStaff/NewFaculty.vue";
 import FacultyDetails from "@/views/FacultyAndStaff/FacultyDetails.vue";
 import UndergraduateStudentsLanding from "@/views/UndergraduateStudents/UndergraduateStudentsLanding.vue";
+import UndergraduateStudents from "@/views/UndergraduateStudents/UndergraduateStudents.vue";
 import Advising from "@/views/UndergraduateStudents/Advising.vue";
+import Requirements from "@/views/UndergraduateStudents/Requirements.vue";
+import Scholarships from "@/views/UndergraduateStudents/Scholarships.vue";
+import Graduation from "@/views/UndergraduateStudents/Graduation.vue";
+import Handbook from "@/views/UndergraduateStudents/Handbook.vue";
+import StudentAdvisoryCommittee from "@/views/UndergraduateStudents/StudentAdvisoryCommittee.vue";
+import PhiAlphaTheta from "@/views/UndergraduateStudents/PhiAlphaTheta.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -75,14 +82,51 @@ const router = createRouter({
     {
       path: '/undergraduateStudents',
       name: 'undergraduateStudents',
-      component: UndergraduateStudentsLanding,
+      component:  UndergraduateStudents,
+      redirect: { name: 'undergraduateStudentsLanding' },
       children: [
+        {
+          path: 'undergraduateStudentsLanding',
+          name: 'undergraduateStudentsLanding',
+          component:  UndergraduateStudentsLanding,
+        },
         {
           path: '/advising',
           name: 'advising',
           component: Advising,
 
+        },
+        {
+          path: '/requirements',
+          name: 'requirements',
+          component: Requirements,
+        },
+        {
+          path: '/scholarships',
+          name: 'scholarships',
+          component: Scholarships,
+        },
+        {
+          path: '/graduation',
+          name: 'graduation',
+          component: Graduation,
+        },
+        {
+          path: '/handbook',
+          name: 'handbook',
+          component: Handbook,
+        },
+        {
+          path: '/studentAdvisoryCommittee',
+          name: 'studentAdvisoryCommittee',
+          component: StudentAdvisoryCommittee,
+        },
+        {
+          path: '/phiAlphaTheta',
+          name: 'phiAlphaTheta',
+          component: PhiAlphaTheta,
         }
+
       ],
       meta:{
         prettyName: 'Undergraduate Students',
