@@ -2,7 +2,6 @@
 import InnerLayout from "@/views/layouts/InnerLayout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import UndergradNav from "@/views/UndergraduateStudents/UndergradNav.vue";
-import UndergraduateStudents from "@/views/UndergraduateStudents/UndergraduateStudents.vue";
 
 
 
