@@ -80,15 +80,15 @@ const router = createRouter({
     },
 
     {
-      path: '/undergraduateStudents',
-      name: 'undergraduateStudents',
-      component:  UndergraduateStudents,
-      redirect: { name: 'undergraduateStudentsLanding' },
+      path: '/undergraduateStudentsLanding',
+      name: 'undergraduateStudentsLanding',
+      component:  UndergraduateStudentsLanding,
+      redirect: { name: 'undergraduateStudents' },
       children: [
         {
-          path: 'undergraduateStudentsLanding',
-          name: 'undergraduateStudentsLanding',
-          component:  UndergraduateStudentsLanding,
+          path: 'undergraduateStudents',
+          name: 'undergraduateStudents',
+          component:  UndergraduateStudents,
         },
         {
           path: '/advising',
