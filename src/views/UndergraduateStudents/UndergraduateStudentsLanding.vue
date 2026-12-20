@@ -1,56 +1,40 @@
 <script setup>
-import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import InnerLayout from "@/views/layouts/InnerLayout.vue";
+import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
+import UndergradNav from "@/views/UndergraduateStudents/UndergradNav.vue";
+import UndergraduateStudents from "@/views/UndergraduateStudents/UndergraduateStudents.vue";
+
+
+
 </script>
 
 <template>
-  <InnerLayout>
-<TwoColumnLayout>
-
-  <template #right-side>
-  <div class="image-container">
-    <img src="@/assets/files/students-desk.png" alt="students sitting at desks">
-  </div>
-
-  <div class="content">
-    <p>History lies at the center of a liberal arts education. History
-      courses convey our collective knowledge of the human past
-      and emphasize written and oral skills, analysis and critical
-      thinking, and the ability to assess conflicting interpretations.
-      These skills prepare students for the responsibilities of
-      citizenship and cultivate an awareness of the complexities
-      of life. History provides valuable preparation for careers
-      in university and college teaching and research, primary
-      and secondary education, law, government, public service,
-      journalism, libraries and museums, international business,
-      and medicine.</p>
-
-    <h6> >> more reasons to study history</h6>
-  </div>
-  </template>
 
 
-  </TwoColumnLayout>
-  </InnerLayout>
+  <inner-layout>
+    <h1 class="undergrad-page">Undergraduate Students</h1>
+    <two-column-layout>
+
+      <template #left-top>
+        <undergrad-nav/>
+      </template>
+
+      <template #right-side>
+        <router-view/>
+      </template>
+
+    </two-column-layout>
+
+  </inner-layout>
+
 </template>
 
 <style scoped>
-div.image-container{
- padding: 10px 10px 0 10px;
 
+h1.undergrad-page {
+  border-bottom: 12px solid var(--burgundy);
+  font-size: 32px;
+  padding: 0 5px 0 5px;
 }
-img{
-  width: 100%;
-  height: 100%;
-  border-radius: 10px;
-
-}
-div.content{
-  p{
-    font-size: 11px;
-  }
-padding: 0 15px 15px 15px;
-}
-
 
 </style>

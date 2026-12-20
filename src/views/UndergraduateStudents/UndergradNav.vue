@@ -4,27 +4,20 @@
 
 <template>
   <section class="undergrad-nav">
-    <div class="links">
-      <router-link :to="{ name: 'Advising'}">Advising</router-link>
-      <router-link :to="{ name: 'Requirements'}">Requirements</router-link>
-      <router-link :to="{ name: 'Scholarships'}">Scholarships</router-link>
-      <router-link :to="{ name: 'Graduation'}">Graduation</router-link>
-      <router-link :to="{ name: 'Handbook'}">Handbook</router-link>
-      <router-link :to="{ name: 'Student-Advisory-Committee'}">Student Advisory Committee</router-link>
-      <router-link :to="{ name: 'Phi-Alpha-Theta'}">Phi Alpha Theta</router-link>
-    </div>
+    <div class="links"><router-link :to="{ name: 'advising' }">Advising</router-link>
+      <router-link :to="{ name: 'requirements' }">Requirements</router-link>
+      <router-link :to="{ name: 'scholarships' }">Scholarships</router-link>
+      <router-link :to="{ name: 'graduation' }">Graduation</router-link>
+      <router-link :to="{ name: 'handbook' }">Handbook</router-link>
+      <router-link :to="{ name: 'studentAdvisoryCommittee' }">Student Advisory Committee</router-link>
+      <router-link :to="{ name: 'phiAlphaTheta' }">Phi Alpha Theta</router-link>
+      </div>
     </section>
 </template>
 
 <style scoped>
 
 section.undergrad-nav {
-
-  h4 {
-    font-size: 0.85rem;
-    color: var(--burgundy);
-    margin-bottom: 10px;
-  }
 
   div.links {
     display: flex;
